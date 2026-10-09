@@ -4,7 +4,9 @@ I'm a Humanitarian maker, tech lover, challenge lover, productivity nerd, dad an
 
 ## 🎙️A little more
 - 🇧🇷 Brazilian living in 🇹🇱 Timor-Leste
-- 🔭 I’m working on ...a secret idea or plan to dominate the world!
+- 🔭 I’m working on ...a secret idea or plan to dominate the world lol!
+- Developing AI models, finetuned from the best video models, image models, text models.
+- Exploring the capabilities of closed-source and open-source AI models.
 - 🌱 I’m learning about tech things that capture my interest.
 - 👯 I’m looking to collaborate on open-source projects for social good.
 - ⚡ Fun fact: I like sci-fi movies and sci-fi TV shows.
