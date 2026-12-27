@@ -23,4 +23,6 @@ I'm a Humanitarian maker, tech lover, challenge lover, productivity nerd, dad an
 <a href="https://twitter.com/askamaral" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=flat-square&logo=twitter&logoColor=white" alt="Twitter"></a>
 [![Whatsapp Badge](https://img.shields.io/badge/-Whatsapp-4CA143?style=flat-square&labelColor=4CA143&logo=whatsapp&logoColor=white&link=https://api.whatsapp.com/send?phone=67078461740&text=Hello!)](https://api.whatsapp.com/send?phone=67078461740&text=Hello!)
 <a href="https://medium.com/@paulo_amaral" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E.svg?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@matenek)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/matenek)
 </div>
