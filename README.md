@@ -1,22 +1,27 @@
-# Hey folks 👋
-I'm a Humanitarian maker, tech lover, challenge lover, productivity nerd, dad and I believe we can make a positive impact in society with code, be it in your local community or on a bigger scale!
+# Paulo Sérgio Amaral
 
+**Digital transformation · Information systems · Data and open source**
 
-## 🎙️A little more
-- 🇧🇷 Brazilian living in 🇹🇱 Timor-Leste
-- 🔭 I’m working on ...a secret idea or plan to dominate the world lol!
-- Developing AI models, finetuned from the best video models, image models, text models.
-- Exploring the capabilities of closed-source and open-source AI models.
-- 🌱 I’m learning about tech things that capture my interest.
-- 👯 I’m looking to collaborate on open-source projects for social good.
-- ⚡ Fun fact: I like sci-fi movies and sci-fi TV shows.
+Based in Timor-Leste, I work with digital transformation, information systems and data. I am interested in practical uses of technology for social impact and in collaboration on open-source projects.
 
+## Areas of interest
 
-### 💬 I'd like to hear you on my networks, if you want to see my professional and funny side: 📫
+**Digital government** — digital public infrastructure and public services
 
-<i>Contact me:</i><br>
+**Information and data** — information systems, interoperability and data analysis
+
+**Technology** — open-source tools and artificial intelligence
+
+## Connect
+
+**Email:** [paulo.s.amaral@outlook.com](mailto:paulo.s.amaral@outlook.com)
+
+**Professional profile:** [LinkedIn](https://www.linkedin.com/in/paulosergioamaral/) · [Website](https://paulo-amaral.github.io)
+
+**More profiles**
+
+<div>
   
-<a href="https://www.linkedin.com/in/paulosergioamaral" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/paulo_s_amaral" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://www.facebook.com/paulo.s.amaral" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://open.spotify.com/user/21zui7c7fuo2whaddtcn7wykq" target="_blank"><img src="https://img.shields.io/badge/Spotify-%231ED760.svg?&style=flat-square&logo=spotify&logoColor=white" alt="Spotify"></a>
