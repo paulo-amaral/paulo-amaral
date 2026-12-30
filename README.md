@@ -12,6 +12,9 @@ Based in Timor-Leste, I work with digital transformation, information systems an
 
 **Technology** — open-source tools and artificial intelligence
 
+**Forward-deployed engineering (FDE)**
+
+
 ## Connect
 
 **Email:** paulo dot s dot amaral at outlook dot com
