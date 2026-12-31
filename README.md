@@ -17,7 +17,7 @@ Based in Timor-Leste, I work with digital transformation, information systems an
 **Business**: transforming and automating businesses using AI and current tools
 
 
-## Connect
+## Let's connect 👋
 
 **Email:** paulo dot s dot amaral at outlook dot com
 
