@@ -14,6 +14,8 @@ Based in Timor-Leste, I work with digital transformation, information systems an
 
 **Forward-deployed engineering (FDE)**
 
+**Business** — transforming and automating businesses using AI and current tools
+
 
 ## Connect
 
